@@ -16,6 +16,6 @@
     "dotenv": "^8.1.0",
     "listr": "^0.14.3",
     "ora": "^4.0.2",
-    "recursive-readdir": "^2.2.2"
+    "recursive-readdir": "^2.2.3"
   }
 }
